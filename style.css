@@ -1,0 +1,100 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+*{
+    font-family: "Inter", sans-serif;
+    padding: 0%;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+      background-color: #dadada;
+}
+
+img{
+    
+    width: 90%;
+    height: 150px;
+    border-radius: 15px;
+    background-color: white;
+}
+nav{
+    width: 100%;
+    height: 60px;
+    background-color: blueviolet;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding:0px 60px;
+    color: white;
+}
+
+nav ul{
+    display: flex;
+    width: 100%;
+    justify-content: space-evenly;
+    list-style: none;
+}
+div{
+    border:1px solid black;
+    background-color: rgb(220, 217, 217);
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 15px;
+    padding: 25px;
+    height: auto;
+    margin: 5px;
+}
+button{
+    background-color: rgb(74, 74, 74);
+    padding: 8px 4px ;
+    width: 200px;
+    color:white;
+    border-radius: 25px;
+    border: none;
+
+}
+#mdiv{
+    display: flex;
+    height: auto;
+    width: 100%;
+    border: none;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+}
+#b1{
+    border: 2px solid rgb(187, 185, 185);
+    height: 40px;
+    width: 120px;
+    background-color: blueviolet;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+h3{
+    color:red;
+    font-weight: bold;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    width: 100%;
+}
+
+nav ul li:hover{
+    border-bottom: 2px orangered solid;
+    
+}
+
+label {
+    font-size: 1.5rem;
+    padding-bottom: 5px;
+    font-variant: small-caps;
+    font-weight: bold;
+}
+
+p{
+    font-size: 0.8rem;
+    color: rgb(65, 63, 63);
+    padding-bottom: 10px;
+}
